@@ -1,0 +1,70 @@
+Pin Freeze File:  version D.22
+
+;If you have made significant changes to your 7300 design and have trouble
+;recreating the same pinout try disabling the FREEZE_OPTIMIZATION option.
+;Removing the semicolon on the FREEZE_OPTIMIZATION line below disables this
+;option.  FREEZE_OPTIMIZATION=OFF tells the optimization software to
+;take account of the pin-assignments (e.g., apply different collapsing
+;rules to logic assigned to fast-function blocks).
+;Do NOT use this option when targeting a 9500 device.
+;FREEZE_OPTIMIZATION: OFF
+9572XL44VQ XC9572XL-5-VQ44
+ovrtmp_1 PIN41
+ovrtmp_2 PIN29
+home_1 PIN38
+home_2 PIN23
+uc_pwm_1 PIN2
+uc_pwm_2 PIN3
+drv_en PIN34
+scs PIN19
+reset PIN33
+sysclk PIN1
+enca_1 PIN37
+enca_2 PIN22
+encb_1 PIN36
+encb_2 PIN21
+ovrcur_1 PIN5
+ovrcur_2 PIN6
+sck PIN14
+llmt_2 PIN27
+llmt_1 PIN39
+sdi PIN18
+hlmt_2 PIN28
+hlmt_1 PIN40
+t3 PIN7
+t4 PIN12
+dir_1 PIN43
+dir_2 PIN31
+t3ex PIN8
+t4ex PIN13
+brk_1 PIN42
+brk_2 PIN30
+int0 PIN20
+pwm_1 PIN44
+pwm_2 PIN32
+sdo PIN16
+
+
+;The remaining section of the .gyd file is for documentation purposes only.
+;It shows where your internal equations were placed in the last successful fit.
+
+PARTITION FB1_1 sck1 cs1 cntl_2_1 cntl_2_0
+		 cntl_1_1 cntl_1_0 a1 N393
+		 N288 a0 N844 N300
+		 N297 sd6 home_2_event home_1_event
+		 sd5 sd4
+PARTITION FB2_1 sck0 eclk cs0 N723
+		 N400 N291 N407 N861
+		 N401 N231 eb_2_1 eb_2_0
+		 ea_2_1 ea_1_1 eb_2_2 eb_1_2
+		 ea_2_2 ea_1_2
+PARTITION FB3_1 home_2_1 sd0 eb_2_3 home_1_1
+		 ea_2_3 sd3 eb_1_3 N1247
+		 N324 ea_1_3 N1357 sd2
+		 a2 N339 EXP6_ sd1
+		 sd7 EXP7_
+PARTITION FB4_4 over_curr_2 N825 over_curr_1 home_2_clean_s
+		 home_2_3 home_2_2 home_1_clean_s home_1_3
+		 home_1_2 eb_1_1 eb_1_0 ea_2_0
+		 ea_1_0 home_2_clean home_1_clean
+

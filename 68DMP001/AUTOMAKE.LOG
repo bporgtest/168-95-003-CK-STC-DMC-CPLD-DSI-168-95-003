@@ -1,0 +1,91 @@
+iSE Auto-Make Log File
+-----------------------
+
+Updating: Create Programming File
+
+Starting: 'C:\Xilinx_WebPACK\bin\nt\exewrap -env @xc.env -tapkeep -pre _ngdbuild1.rsp  -command _ngdbuild2.rsp '
+
+
+EXEWRAP detected that program '_ngdbld.bat' completed successfully.
+
+Starting: 'ngdbuild.exe -f ngdbuild.rsp '
+
+
+Release WebPACK 3.2WP3.x - ngdbuild D.22
+Copyright (c) 1995-2000 Xilinx, Inc.  All rights reserved.
+
+Command Line: ngdbuild -dd _ngo -uc dmc.ucf -sd
+C:\Xilinx_WebPACK\XC9000\data\map -p XC9500XL dmc.ngo dmc.ngd 
+
+Launcher: Executing edif2ngd "dmc.edn" "_ngo\dmc.ngo"
+Release WebPACK 3.2WP3.x - edif2ngd D.22
+Copyright (c) 1995-2000 Xilinx, Inc.  All rights reserved.
+Reading NCF file "dmc.ncf"...
+Writing the design to "_ngo/dmc.ngo"...
+Reading NGO file "C:/PROJ/DSI/AccuRy/31dmc/cpld/_ngo/dmc.ngo" ...
+Reading component libraries for design expansion...
+
+Annotating constraints to design from file "dmc.ucf" ...
+
+Checking timing specifications ...
+
+Checking expanded design ...
+
+NGDBUILD Design Results Summary:
+  Number of errors:     0
+  Number of warnings:   0
+
+Writing NGD file "dmc.ngd" ...
+
+Writing NGDBUILD log file "dmc.bld"...
+
+NGDBUILD done.
+EXEWRAP detected that program 'ngdbuild.exe' completed successfully.
+
+Done: completed successfully.
+
+Starting: 'C:\Xilinx_WebPACK\bin\nt\exewrap -batch  -command CreatCtl.bat '
+
+
+Done: completed successfully.
+
+Starting: 'C:\Xilinx_WebPACK\bin\nt\exewrap @3605.rsp'
+Original: 'hitop -f dmc.ngd -s -o dmc'
+
+
+Starting: 'hitop -f dmc.ngd -s -o dmc '
+
+
+Release WebPACK 3.2WP3.x - Optimizer/Partitioner D.22
+Copyright (c) 1995-2000 Xilinx, Inc.  All rights reserved.
+NGD2NDS passed. The NDS network is created.
+
+
+
+Considering device XC9572XL-VQ44.
+    Flattening design..
+    Timing optimization
+    Timing driven global resource optimization    General global resource optimization........
+    Re-checking device resources ...
+    Mapping a total of 67 equations into 4 function blocks..................
+Design dmc has been optimized and fit into device XC9572XL-5-VQ44.
+EXEWRAP detected that program 'hitop' completed successfully.
+
+Done: completed successfully.
+
+Starting: 'C:\Xilinx_WebPACK\bin\nt\exewrap -batch -env @xc.env  -command epldall.bat '
+
+
+Done: completed successfully.
+
+Starting: 'C:\Xilinx_WebPACK\bin\nt\exewrap -env @xc.env  -command hprep6 -i dmc -r int -a -l dmc.log -n dmc '
+
+
+Done: completed successfully.
+
+Starting: 'C:\Xilinx_WebPACK\bin\nt\exewrap -batch -env @xc.env  -command testfit.bat '
+
+
+dmc.jed was successfully created. 
+
+Done: completed successfully.
